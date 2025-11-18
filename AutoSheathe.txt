@@ -1,0 +1,6 @@
+## Title: AutoSheathe
+## Author: Breadispan
+## Version: 1.0.1
+## APIVersion: 101047 101046 101045
+## Description: Automatically sheath the weapon after combat finish.
+AutoSheathe.lua
